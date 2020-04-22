@@ -1,6 +1,6 @@
 Welcome to the AudioPuff wiki!
 
-AudioPuff is a clone of SoundCloud that is currently in development, check back later updates!
+AudioPuff is a clone of SoundCloud that is currently in development, check back later for updates!
 
 - [AudioPuff (currently goes to the wiki)](https://github.com/glenpark00/AudioPuff/wiki)
 - [Soundcloud website](https://soundcloud.com/)

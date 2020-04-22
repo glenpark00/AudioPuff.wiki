@@ -1,36 +1,38 @@
 ## users
 Column | Data Type | Details
 --- | --- | ---
-id | integer | not null, primary key
-username | string | not null, unique, indexed
-email | string | not null, unique, indexed
-password_digest | string | not null
-session_token | string | not null, unique, indexed
-created_at | datetime | not null
-updated_at | datetime |	not null
+`id` | integer | not null, primary key
+`username` | string | not null, unique, indexed
+`email` | string | not null, unique, indexed
+`image_url` | string | no constraints
+`password_digest` | string | not null
+`session_token` | string | not null, unique, indexed
+`created_at` | datetime | not null
+`updated_at` | datetime |	not null
 
 ## songs
 Column | Data Type | Details
 --- | --- | ---
-id | integer | not null, primary key
-title | string | not null
-description | text | no constraints
-minutes | integer | not null
-seconds | integer | not null
-user_id | integer | not null, indexed, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`title` | string | not null
+`description` | text | no constraints
+`image_url` | string | no constraints
+`minutes` | integer | not null
+`seconds` | integer | not null
+`user_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 - `user_id` references `users`
 
 ## likes
 Column | Data Type | Details
 --- | --- | ---
-id | integer | not null, primary key
-user_id | integer | not null, indexed, foreign key
-song_id | integer | not null, indexed, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`user_id` | integer | not null, indexed, foreign key
+`song_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 - `user_id` references `users`
 - `song_id` references songs
@@ -39,9 +41,9 @@ updated_at | datetime | not null
 ## follows
 Column | Data Type | Details
 --- | --- | ---
-id | integer | not null, primary key
-follower_id | integer | not null, indexed, foreign key
-followee_id | integer | not null, indexed, foreign key
+`id` | integer | not null, primary key
+`follower_id` | integer | not null, indexed, foreign key
+`followee_id` | integer | not null, indexed, foreign key
 
 - `follower_id` and `followee_id` both reference `users`
 - Index on `[follower_id, followee_id]`, `unique: true`
@@ -49,13 +51,13 @@ followee_id | integer | not null, indexed, foreign key
 ## comments
 Column | Data Type | Details
 --- | --- | ---
-id | integer | not null, primary key
-content | text | not null
-minutes | integer | not null
-seconds | integer | not null 
-user_id | integer | not null, indexed, foreign key
-song_id | integer | not null, indexed, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
+`id` | integer | not null, primary key
+`content` | text | not null
+`minutes` | integer | not null
+`seconds` | integer | not null 
+`user_id` | integer | not null, indexed, foreign key
+`song_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
 
 - `user_id` references `users`

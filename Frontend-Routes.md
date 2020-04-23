@@ -18,19 +18,19 @@ The following routes, defined in App, will render components between NavBar and 
         - `GenreIndexItem`
             - `SongIndexItem`
 - `/stream`
-    - `RecommendedSongsIndex`
+    - `RecommendedSongIndex`
         - `SongStreamItem`
 - `users/:userId`
-    - `RecentSongsIndex`
+    - `RecentSongIndex`
         - `SongStreamItem`
 - `users/:userId/popular-tracks`
-    - `PopularSongsIndex`
+    - `PopularSongIndex`
         - `SongStreamItem`
 - `users/:userId/tracks`
     - `SongIndex`
         - `SongIndexItem`
 - `users/:userId/likes`
-    - `LikesIndex`
+    - `LikeIndex`
         - `SongIndexItem`
 - `users/:userId/following`
     - `FollowIndex`
@@ -39,5 +39,7 @@ The following routes, defined in App, will render components between NavBar and 
     - `SongForm`
 - `/songs/:songId`
     - `SongShow`
+    - `CommentIndex`
+        - `CommentIndexItem`
 - `/songs/:songId/edit`
     - `SongForm`

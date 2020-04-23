@@ -29,6 +29,12 @@ The following routes, defined in App, will render components between NavBar and 
 - `users/:userId/tracks`
     - `SongIndex`
         - `SongIndexItem`
+- `users/:userId/likes`
+    - `LikesIndex`
+        - `SongIndexItem`
+- `users/:userId/following`
+    - `FollowIndex`
+        - `UserIndexItem`
 - `/songs/upload`
     - `SongForm`
 - `/songs/:songId`

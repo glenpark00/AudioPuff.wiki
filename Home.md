@@ -6,3 +6,4 @@ AudioPuff is a clone of SoundCloud that is currently in development, check back 
 - [Soundcloud website](https://soundcloud.com/)
 - [Schema](https://github.com/glenpark00/AudioPuff/wiki/Database-Schema)
 - [Sample State](https://github.com/glenpark00/AudioPuff/wiki/Sample-State)
+- [Backend Routes](https://github.com/glenpark00/AudioPuff/wiki/Backend-Routes)

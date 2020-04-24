@@ -26,14 +26,22 @@
     users: {
       1: {
         id: 1,
-        username: "cumulus56"  ,
-        email: "cumulo_nimbus@icloud.com"     
+        displayName: "Cumulonimbus",
+        profileUrl: "cumulus56",
+        email: "cumulo_nimbus@icloud.com",
+        profileImageUrl: "rainy_cloud.png",
+        headerImageUrl: "default_header.png",
+        firstName: "Cumulo",
+        lastName: "Nimbus",
+        city: "Cloud Town",
+        country: "Sky"
+        bio: ""
       },
       2: {
         id: 2,
-        username: "stratus74",
+        displayName: "Stratus Cloudus",
         email: "stratospherus@icloud.com",
-        imageUrl: "good_looking_cloud.png"
+        profileImageUrl: "good_looking_cloud.png"
       }
     },
     likes: {

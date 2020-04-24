@@ -2,6 +2,7 @@
 Column | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
+`display_name` | string | not null
 `profile_url` | string | not null, unique, indexed
 `email` | string | not null, unique, indexed
 `profile_image_url` | string | not null, default value

@@ -5,6 +5,7 @@
 
 ### `users`
 - `GET /api/users` - returns the user information, and also used for the User Search feature
+- `GET /api/users/:id` - returns a specific users information
 - `POST /api/users` - sign up
 
 ### `session`

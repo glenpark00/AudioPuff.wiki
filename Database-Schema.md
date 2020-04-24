@@ -14,6 +14,7 @@ Column | Data Type | Details
 `last_name` | string | no constraints
 `city` | string | no constraints
 `country` | string | no constraints
+`bio` | text | no constraints
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 

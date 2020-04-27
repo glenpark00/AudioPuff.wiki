@@ -1,4 +1,4 @@
-##** **AudioPuff:** A new place to share your mixtapes  
+## **AudioPuff:** A new place to share your mixtapes  
 
 ## 1. Heroku Hosting
 ## 2. Users 

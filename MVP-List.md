@@ -1,3 +1,5 @@
+### **AudioPuff:** A new place to share your mixtapes  
+
 ## 1. Heroku Hosting
 ## 2. Users 
 - [ ] Users can sign up, sign in, edit their information, and logout

@@ -1,4 +1,4 @@
-## users
+## `users`
 Column | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
@@ -19,7 +19,7 @@ Column | Data Type | Details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-## songs
+## `songs`
 Column | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
@@ -34,7 +34,7 @@ Column | Data Type | Details
 
 - `user_id` references `users`
 
-## likes
+## `likes`
 Column | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
@@ -47,7 +47,7 @@ Column | Data Type | Details
 - `song_id` references songs
 - Index on `[:song_id, :user_id]`, `unique: true`
 
-## follows
+## `follows`
 Column | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key
@@ -57,7 +57,7 @@ Column | Data Type | Details
 - `follower_id` and `followee_id` both reference `users`
 - Index on `[follower_id, followee_id]`, `unique: true`
 
-## comments
+## `comments`
 Column | Data Type | Details
 --- | --- | ---
 `id` | integer | not null, primary key

@@ -5,8 +5,6 @@ Column | Data Type | Details
 `profile_url` | string | not null, unique, indexed
 `display_name` | string | not null
 `email` | string | not null, unique, indexed
-`profile_image_url` | string | not null, default value
-`header_image_url`| string | not null, default value
 `age` | integer | greater than or equal to 15
 `gender` | string | not null
 `password_digest` | string | not null
@@ -25,7 +23,6 @@ Column | Data Type | Details
 `id` | integer | not null, primary key
 `title` | string | not null
 `description` | text | no constraints
-`image_url` | string | not null, default value
 `minutes` | integer | not null
 `seconds` | integer | not null
 `user_id` | integer | not null, indexed, foreign key

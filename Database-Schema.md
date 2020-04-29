@@ -24,8 +24,6 @@ Column | Data Type | Details
 `title` | string | not null
 `song_url` | string| not null
 `description` | text | no constraints
-`minutes` | integer | not null
-`seconds` | integer | not null
 `genre` | string | not null
 `user_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not null
